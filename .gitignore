@@ -1,0 +1,15 @@
+# Python
+__pycache__/
+*.py[cod]
+
+# Виртуальное окружение
+.venv/
+venv/
+
+# Результаты работы программы
+data/output.json
+data/app.log
+
+# Настройки IDE
+.idea/
+.vscode/
